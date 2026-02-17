@@ -5,6 +5,9 @@ A simplistic, terminal-based game inspired by Minesweeper made in C++. Originall
 Make is used to build the program.
 
 Notably, the project utilises ncurses and pthreads.
+
+> [!NOTE]
+> I may come back to this old project one day and rewrite it to better demonstrate my current skills, fix various issues, and improve the overall user experience.
 ## Controls
 Both a mouse and keyboard are required to play this version. Game controls are bound to specific buttons and can not be remapped. 
 ```
